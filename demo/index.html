@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cited answers</title>
+  <meta name="description" content="Ask about the rules of a fictional night railway. Every statement is checked against the source and the quote is highlighted." />
+  <link rel="icon" href="data:," />
+</head>
+<body>
+  <header>
+    <p class="tag">Pet project. The railway and its rules are made up.</p>
+    <h1>Answers that show their source</h1>
+    <p class="intro">Ask about a night train. A statement stays only if its quote is found in the rules, word for word.</p>
+  </header>
+  <main>
+    <section class="ask" aria-label="Question and answer">
+      <div class="field" role="search">
+        <input id="question" maxlength="300" aria-label="Your question" autocomplete="off" />
+        <button id="send" type="button">Ask</button>
+      </div>
+      <div class="samples" id="samples"></div>
+      <div id="answer" aria-live="polite"></div>
+      <label class="switch"><input type="checkbox" id="unreliable" /><span></span>Let the model make things up</label>
+    </section>
+    <section class="rules" id="rules" aria-label="Rules" tabindex="0"></section>
+  </main>
+  <footer>This page runs without a server, so a simple stand-in picks sentences instead of a language model. The server in the repository uses Claude with the same checks.</footer>
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>
